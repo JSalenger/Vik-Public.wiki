@@ -1,0 +1,1 @@
+We're a super simple django project. The dependencies are in the requirements.txt file. This should be easy. 
